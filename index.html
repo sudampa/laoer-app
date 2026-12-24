@@ -1077,6 +1077,7 @@
         container.appendChild(el);
         setTimeout(() => { el.style.opacity = '0'; setTimeout(() => el.remove(), 250); }, 2400);
       }
+      window.showToast = showToast;
 
       function openConfirmModal(title, message, onConfirm) {
         document.getElementById('modal-title').textContent = title;
